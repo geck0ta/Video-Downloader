@@ -1,0 +1,13 @@
+downloads/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+cloudflared.exe
+cloudflared.exe.exe
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
